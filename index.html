@@ -1,0 +1,384 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BLACK BARBER — премиальный барбершоп в Алматы</title>
+  <meta name="description" content="BLACK BARBER — барбершоп в Алматы. Мужские стрижки, оформление бороды, комплексный уход. Запись через WhatsApp.">
+  <meta name="theme-color" content="#0b0b0c">
+
+  <!-- Шрифты Google Fonts (бесплатные). Без интернета подставятся системные шрифты. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== ШАПКА ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo" aria-label="BLACK BARBER — на главную">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/></svg>
+        </span>
+        <span class="logo__text">BLACK <b>BARBER</b></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a href="#about" class="nav__link">О нас</a></li>
+          <li><a href="#services" class="nav__link">Услуги</a></li>
+          <li><a href="#gallery" class="nav__link">Галерея</a></li>
+          <li><a href="#masters" class="nav__link">Мастера</a></li>
+          <li><a href="#reviews" class="nav__link">Отзывы</a></li>
+          <li><a href="#contacts" class="nav__link">Контакты</a></li>
+        </ul>
+        <a href="#booking" class="btn btn--gold btn--sm nav__cta">Записаться</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== ГЛАВНЫЙ ЭКРАН ===== -->
+    <section class="hero" id="home">
+      <div class="hero__bg photo is-demo" data-photo="images/hero.jpg" data-label="Фото: интерьер барбершопа"></div>
+      <div class="hero__overlay"></div>
+
+      <div class="container hero__content">
+        <p class="eyebrow reveal">Барбершоп · Алматы</p>
+        <h1 class="hero__title reveal" style="--d:.1s">
+          Стиль начинается<br>с <em>идеальной</em> линии
+        </h1>
+        <p class="hero__text reveal" style="--d:.2s">
+          Точные стрижки, классическое бритьё и уход за бородой
+          в атмосфере, где каждая деталь работает на ваш образ.
+        </p>
+        <div class="hero__actions reveal" style="--d:.3s">
+          <a href="#booking" class="btn btn--gold">Записаться</a>
+          <a href="#services" class="btn btn--ghost">Услуги и цены</a>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Прокрутить вниз">
+        <span>Scroll</span>
+        <i></i>
+      </a>
+    </section>
+
+    <!-- ===== О БАРБЕРШОПЕ ===== -->
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__media reveal">
+          <div class="photo is-demo about__photo" data-photo="images/about.jpg" data-label="Фото: рабочее место мастера"></div>
+          <div class="about__badge">
+            <strong>Black</strong>
+            <span>Barber<br>Almaty</span>
+          </div>
+        </div>
+
+        <div class="about__text">
+          <p class="eyebrow reveal">О барбершопе</p>
+          <h2 class="section-title reveal" style="--d:.1s">Место, где мужчина<br>занимается собой</h2>
+          <p class="lead reveal" style="--d:.15s">
+            BLACK BARBER — это тёмный, спокойный интерьер, мастера, которые слушают пожелания,
+            и сервис без спешки. Мы работаем над результатом, а не над количеством клиентов.
+          </p>
+
+          <ul class="features">
+            <li class="feature reveal" style="--d:.2s">
+              <span class="feature__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6.5 7 .9-5.1 4.8 1.3 7-6.2-3.4L5.8 21.2l1.3-7L2 9.4l7-.9z"/></svg>
+              </span>
+              <div>
+                <h3>Точная работа</h3>
+                <p>Чёткие контуры, аккуратные переходы, стрижка под форму головы.</p>
+              </div>
+            </li>
+            <li class="feature reveal" style="--d:.28s">
+              <span class="feature__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              </span>
+              <div>
+                <h3>Без спешки</h3>
+                <p>Запись по времени: вы приходите к назначенному часу, а не в очередь.</p>
+              </div>
+            </li>
+            <li class="feature reveal" style="--d:.36s">
+              <span class="feature__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+              </span>
+              <div>
+                <h3>Атмосфера</h3>
+                <p>Тёмное дерево, тёплый свет, хорошая музыка и крепкий кофе.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== УСЛУГИ И ЦЕНЫ ===== -->
+    <section class="section services" id="services">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow reveal">Услуги и цены</p>
+          <h2 class="section-title reveal" style="--d:.1s">Всё, что нужно для образа</h2>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal" style="--d:.05s">
+            <span class="card__num">01</span>
+            <h3 class="card__title">Мужская стрижка</h3>
+            <p class="card__text">Консультация, стрижка машинкой и ножницами, укладка и финальная стайлинг-обработка.</p>
+            <div class="card__bottom">
+              <span class="price">5 000 <small>₸</small></span>
+              <button type="button" class="btn btn--outline btn--sm" data-service="Мужская стрижка — 5000 ₸">Выбрать</button>
+            </div>
+          </article>
+
+          <article class="card card--featured reveal" style="--d:.15s">
+            <span class="card__tag">Выгодно</span>
+            <span class="card__num">02</span>
+            <h3 class="card__title">Комплекс</h3>
+            <p class="card__text">Стрижка и оформление бороды за один визит. Полный образ от макушки до подбородка.</p>
+            <div class="card__bottom">
+              <span class="price">7 000 <small>₸</small></span>
+              <button type="button" class="btn btn--gold btn--sm" data-service="Комплекс — 7000 ₸">Выбрать</button>
+            </div>
+          </article>
+
+          <article class="card reveal" style="--d:.25s">
+            <span class="card__num">03</span>
+            <h3 class="card__title">Оформление бороды</h3>
+            <p class="card__text">Моделирование формы, чёткий контур, уход за кожей и бородой горячим полотенцем.</p>
+            <div class="card__bottom">
+              <span class="price">3 000 <small>₸</small></span>
+              <button type="button" class="btn btn--outline btn--sm" data-service="Оформление бороды — 3000 ₸">Выбрать</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ГАЛЕРЕЯ ===== -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow reveal">Галерея</p>
+          <h2 class="section-title reveal" style="--d:.1s">Наши работы</h2>
+          <p class="note reveal" style="--d:.15s">Демонстрационные изображения. Замените их фотографиями реальных работ.</p>
+        </header>
+
+        <div class="gallery__grid">
+          <button type="button" class="gallery__item gallery__item--tall reveal" data-caption="Классическая стрижка">
+            <span class="photo is-demo" data-photo="images/gallery-1.jpg" data-label="Фото 1"></span>
+            <span class="gallery__cap">Классическая стрижка</span>
+          </button>
+          <button type="button" class="gallery__item reveal" style="--d:.08s" data-caption="Фейд и укладка">
+            <span class="photo is-demo" data-photo="images/gallery-2.jpg" data-label="Фото 2"></span>
+            <span class="gallery__cap">Фейд и укладка</span>
+          </button>
+          <button type="button" class="gallery__item reveal" style="--d:.16s" data-caption="Борода: контур">
+            <span class="photo is-demo" data-photo="images/gallery-3.jpg" data-label="Фото 3"></span>
+            <span class="gallery__cap">Борода: контур</span>
+          </button>
+          <button type="button" class="gallery__item gallery__item--wide reveal" style="--d:.1s" data-caption="Интерьер">
+            <span class="photo is-demo" data-photo="images/gallery-4.jpg" data-label="Фото 4"></span>
+            <span class="gallery__cap">Интерьер</span>
+          </button>
+          <button type="button" class="gallery__item reveal" style="--d:.18s" data-caption="Горячее полотенце">
+            <span class="photo is-demo" data-photo="images/gallery-5.jpg" data-label="Фото 5"></span>
+            <span class="gallery__cap">Горячее полотенце</span>
+          </button>
+          <button type="button" class="gallery__item reveal" style="--d:.26s" data-caption="Детали образа">
+            <span class="photo is-demo" data-photo="images/gallery-6.jpg" data-label="Фото 6"></span>
+            <span class="gallery__cap">Детали образа</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== МАСТЕРА ===== -->
+    <section class="section masters" id="masters">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow reveal">Наши мастера</p>
+          <h2 class="section-title reveal" style="--d:.1s">Люди, которые делают стиль</h2>
+          <p class="note reveal" style="--d:.15s">Демонстрационные данные: имена и описания заменяются на реальные.</p>
+        </header>
+
+        <div class="masters__grid">
+          <article class="master reveal">
+            <div class="master__photo photo is-demo" data-photo="images/master-1.jpg" data-label="Фото мастера"></div>
+            <h3 class="master__name">Барбер №1 <small>(демо)</small></h3>
+            <p class="master__role">Топ-барбер · Классические стрижки</p>
+            <p class="master__text">Работа ножницами, форма и силуэт, аккуратные классические образы.</p>
+          </article>
+
+          <article class="master reveal" style="--d:.1s">
+            <div class="master__photo photo is-demo" data-photo="images/master-2.jpg" data-label="Фото мастера"></div>
+            <h3 class="master__name">Барбер №2 <small>(демо)</small></h3>
+            <p class="master__role">Фейды и современные формы</p>
+            <p class="master__text">Плавные переходы, текстура, стрижки под машинку и стайлинг.</p>
+          </article>
+
+          <article class="master reveal" style="--d:.2s">
+            <div class="master__photo photo is-demo" data-photo="images/master-3.jpg" data-label="Фото мастера"></div>
+            <h3 class="master__name">Барбер №3 <small>(демо)</small></h3>
+            <p class="master__role">Борода и опасное бритьё</p>
+            <p class="master__text">Моделирование бороды, чёткие контуры, уход и классическое бритьё.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ОТЗЫВЫ ===== -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow reveal">Отзывы</p>
+          <h2 class="section-title reveal" style="--d:.1s">Говорят клиенты</h2>
+          <p class="note reveal" style="--d:.15s">Демонстрационные отзывы для макета. Не являются реальными высказываниями.</p>
+        </header>
+
+        <div class="reviews__grid">
+          <figure class="review reveal">
+            <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <blockquote>«Пример отзыва: аккуратная стрижка, приятная атмосфера и никакой спешки. Ушёл довольным.»</blockquote>
+            <figcaption><b>Клиент А</b><span>Демо-отзыв</span></figcaption>
+          </figure>
+
+          <figure class="review reveal" style="--d:.1s">
+            <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <blockquote>«Пример отзыва: борода оформлена чётко, форма держится долго. Запись через WhatsApp очень удобна.»</blockquote>
+            <figcaption><b>Клиент Б</b><span>Демо-отзыв</span></figcaption>
+          </figure>
+
+          <figure class="review reveal" style="--d:.2s">
+            <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <blockquote>«Пример отзыва: взял комплекс — стрижка и борода за один визит. Сервис на высоком уровне.»</blockquote>
+            <figcaption><b>Клиент В</b><span>Демо-отзыв</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ЗАПИСЬ ===== -->
+    <section class="section booking" id="booking">
+      <div class="container booking__grid">
+        <div class="booking__info">
+          <p class="eyebrow reveal">Запись</p>
+          <h2 class="section-title reveal" style="--d:.1s">Запишитесь<br>на удобное время</h2>
+          <p class="lead reveal" style="--d:.15s">
+            Заполните форму — заявка откроется в WhatsApp уже с готовым сообщением.
+            Администратор подтвердит время в ответ.
+          </p>
+          <ul class="steps reveal" style="--d:.2s">
+            <li><span>1</span>Выберите услугу</li>
+            <li><span>2</span>Укажите имя и телефон</li>
+            <li><span>3</span>Отправьте заявку в WhatsApp</li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="bookingForm" style="--d:.15s" novalidate>
+          <div class="field">
+            <label for="service">Услуга</label>
+            <select id="service" name="service" required>
+              <option value="">Выберите услугу</option>
+              <option value="Мужская стрижка — 5000 ₸">Мужская стрижка — 5 000 ₸</option>
+              <option value="Оформление бороды — 3000 ₸">Оформление бороды — 3 000 ₸</option>
+              <option value="Комплекс — 7000 ₸">Комплекс — 7 000 ₸</option>
+            </select>
+            <span class="error" data-error-for="service"></span>
+          </div>
+
+          <div class="field">
+            <label for="name">Ваше имя</label>
+            <input type="text" id="name" name="name" placeholder="Например, Алибек" autocomplete="given-name" required>
+            <span class="error" data-error-for="name"></span>
+          </div>
+
+          <div class="field">
+            <label for="phone">Номер телефона</label>
+            <input type="tel" id="phone" name="phone" placeholder="+7 700 000 00 00" autocomplete="tel" inputmode="tel" required>
+            <span class="error" data-error-for="phone"></span>
+          </div>
+
+          <div class="field">
+            <label for="wish">Пожелание по дате и времени <em>(необязательно)</em></label>
+            <input type="text" id="wish" name="wish" placeholder="Например, завтра после 18:00">
+          </div>
+
+          <button type="submit" class="btn btn--gold btn--block">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6A12 12 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5zM12 22a10 10 0 0 1-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A10 10 0 1 1 12 22zm5.5-7.5c-.3-.2-1.8-.9-2-1s-.5-.2-.7.2-.8 1-.9 1.1-.3.2-.6 0a8.2 8.2 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2c-.2-.3 0-.5.1-.6l.5-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.4 3.800 3.800 0 0 0-1.200 2.800 6.600 6.600 0 0 0 1.400 3.500 15 15 0 0 0 5.800 5.100c2.100.9 2.900.9 3.400.8a2.900 2.900 0 0 0 1.900-1.300 2.400 2.400 0 0 0 .2-1.300c-.1-.1-.3-.2-.6-.4z"/></svg>
+            Отправить заявку в WhatsApp
+          </button>
+          <p class="form__note">Нажимая кнопку, вы откроете WhatsApp с готовым сообщением. Заявка отправится после вашего подтверждения в мессенджере.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== КОНТАКТЫ ===== -->
+    <section class="section contacts" id="contacts">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow reveal">Контакты</p>
+          <h2 class="section-title reveal" style="--d:.1s">Мы в Алматы</h2>
+          <p class="note reveal" style="--d:.15s">Контактные данные ниже — демонстрационные. Замените их реальными.</p>
+        </header>
+
+        <div class="contacts__grid">
+          <div class="contact reveal">
+            <span class="contact__label">Город</span>
+            <p>Алматы, Казахстан</p>
+            <span class="contact__label">Адрес</span>
+            <p>Адрес будет указан <small>(демо)</small></p>
+          </div>
+          <div class="contact reveal" style="--d:.1s">
+            <span class="contact__label">Телефон / WhatsApp</span>
+            <p id="phoneDisplay">+7 700 000 00 00 <small>(демо)</small></p>
+            <span class="contact__label">Часы работы</span>
+            <p>Ежедневно, 10:00–21:00 <small>(демо)</small></p>
+          </div>
+          <div class="contact contact--cta reveal" style="--d:.2s">
+            <h3>Есть вопрос?</h3>
+            <p>Напишите нам напрямую — ответим в WhatsApp.</p>
+            <a href="#" class="btn btn--gold js-whatsapp" target="_blank" rel="noopener">Написать в WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== ПОДВАЛ ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="logo__text">BLACK <b>BARBER</b></span>
+      <p>© <span id="year">2026</span> BLACK BARBER · Алматы. Демонстрационный сайт.</p>
+      <a href="#home" class="footer__up">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <!-- Плавающая кнопка WhatsApp -->
+  <a href="#" class="wa-float js-whatsapp" target="_blank" rel="noopener" aria-label="Написать в WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6A12 12 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5zM12 22a10 10 0 0 1-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A10 10 0 1 1 12 22zm5.500-7.500c-.3-.2-1.800-.9-2-1s-.5-.2-.7.2-.8 1-.9 1.100-.3.2-.6 0a8.200 8.200 0 0 1-2.400-1.500 9 9 0 0 1-1.700-2c-.2-.3 0-.5.1-.6l.5-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.100c-.2-.5-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.4 3.800 3.800 0 0 0-1.200 2.800 6.600 6.600 0 0 0 1.400 3.500 15 15 0 0 0 5.800 5.100c2.100.9 2.900.9 3.400.8a2.900 2.900 0 0 0 1.900-1.300 2.400 2.400 0 0 0 .2-1.300c-.1-.1-.3-.2-.6-.4z"/></svg>
+  </a>
+
+  <!-- Лайтбокс галереи -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фото" hidden>
+    <button type="button" class="lightbox__close" id="lightboxClose" aria-label="Закрыть">×</button>
+    <div class="lightbox__stage">
+      <div class="photo is-demo lightbox__photo" id="lightboxPhoto"></div>
+      <p class="lightbox__cap" id="lightboxCap"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
