@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Мансур • DeepFrame — создание сайтов в Алматы</title>
+  <meta name="description" content="DeepFrame — личное портфолио веб-разработчика Мансура из Алматы. Современные сайты для бизнеса и личных брендов.">
+  <meta name="theme-color" content="#0c0c0b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Мансур • DeepFrame — создание сайтов">
+  <meta property="og:description" content="Создаю сайты, которые представляют ваш бизнес достойно.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230c0c0b'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='30' text-anchor='middle' fill='%23efe9dc'%3EDF%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Верхняя панель -->
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#home" data-link>
+      <span class="brand-name">Мансур • DeepFrame</span>
+      <span class="brand-city" data-i18n="city">Алматы</span>
+    </a>
+    <div class="topbar-right">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="ru">RU</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <button type="button" class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu" data-i18n-aria="menu_open">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Меню -->
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Меню" data-i18n-aria="menu_label">
+    <div class="menu-top">
+      <span class="brand-name">Мансур • DeepFrame</span>
+      <button type="button" class="menu-close" id="menuClose" aria-label="Закрыть меню" data-i18n-aria="menu_close">
+        <span class="menu-close-text" data-i18n="close">Закрыть</span>
+        <span class="menu-close-x" aria-hidden="true"></span>
+      </button>
+    </div>
+    <nav class="menu-nav" aria-label="Основная навигация">
+      <ol>
+        <li><a href="#home" data-link><i>01</i><span data-i18n="nav_home">Главная</span></a></li>
+        <li><a href="#projects" data-link><i>02</i><span data-i18n="nav_projects">Проекты</span></a></li>
+        <li><a href="#services" data-link><i>03</i><span data-i18n="nav_services">Услуги</span></a></li>
+        <li><a href="#advantages" data-link><i>04</i><span data-i18n="nav_advantages">Преимущества</span></a></li>
+        <li><a href="#process" data-link><i>05</i><span data-i18n="nav_process">Этапы работы</span></a></li>
+        <li><a href="#reviews" data-link><i>06</i><span data-i18n="nav_reviews">Отзывы</span></a></li>
+        <li><a href="#faq" data-link><i>07</i><span data-i18n="nav_faq">Частые вопросы</span></a></li>
+        <li><a href="#order" data-link><i>08</i><span data-i18n="nav_order">Заказать сайт</span></a></li>
+        <li><a href="#contacts" data-link><i>09</i><span data-i18n="nav_contacts">Контакты</span></a></li>
+      </ol>
+    </nav>
+    <div class="menu-foot">
+      <a href="https://wa.me/77078962407" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://t.me/DeepFrameWeb" target="_blank" rel="noopener">Telegram</a>
+      <a href="mailto:forkikm2009@gmail.com">Email</a>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- Главная -->
+    <section class="hero" id="home">
+      <div class="hero-mark" aria-hidden="true">DF</div>
+      <div class="container hero-inner">
+        <p class="eyebrow reveal" data-i18n="hero_eyebrow">Веб-разработка · Алматы</p>
+        <h1 class="reveal" data-i18n="hero_title">Создаю сайты, которые представляют ваш бизнес достойно</h1>
+        <p class="lead reveal" data-i18n="hero_text">Разрабатываю современные сайты для бизнеса и личных брендов. Продуманный дизайн, удобная структура и внимание к каждой детали.</p>
+        <div class="actions reveal">
+          <a class="btn btn-primary" href="#projects" data-link data-i18n="hero_btn1">Посмотреть проекты</a>
+          <a class="btn btn-ghost" href="#order" data-link data-i18n="hero_btn2">Обсудить проект</a>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#projects" data-link aria-label="Scroll"><span></span></a>
+    </section>
+
+    <!-- Проекты -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="num">02</span>
+          <h2 data-i18n="projects_title">Проекты</h2>
+          <p data-i18n="projects_sub">Избранные работы. Каждый проект — отдельная история и индивидуальное решение.</p>
+        </header>
+        <div class="projects" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Услуги -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="num">03</span>
+          <h2 data-i18n="services_title">Услуги</h2>
+          <p data-i18n="services_sub">Направления разработки. Стоимость — по запросу, после обсуждения задачи.</p>
+        </header>
+        <ul class="services">
+          <li class="service reveal"><span class="service-n">01</span><h3 data-i18n="s1_t">Лендинги</h3><p data-i18n="s1_d">Одностраничные сайты, которые ясно доносят предложение и ведут к обращению.</p></li>
+          <li class="service reveal"><span class="service-n">02</span><h3 data-i18n="s2_t">Сайты для бизнеса</h3><p data-i18n="s2_d">Многораздельные сайты компаний со структурой, продуманной под ваших клиентов.</p></li>
+          <li class="service reveal"><span class="service-n">03</span><h3 data-i18n="s3_t">Сайты-визитки</h3><p data-i18n="s3_d">Лаконичное представление специалиста или компании: кто вы, чем занимаетесь, как связаться.</p></li>
+          <li class="service reveal"><span class="service-n">04</span><h3 data-i18n="s4_t">Интернет-магазины</h3><p data-i18n="s4_d">Каталог, удобная витрина и понятный путь покупателя к заказу.</p></li>
+          <li class="service reveal"><span class="service-n">05</span><h3 data-i18n="s5_t">Индивидуальные веб-проекты</h3><p data-i18n="s5_d">Нестандартные задачи и интерфейсы, для которых готовые шаблоны не подходят.</p></li>
+        </ul>
+        <p class="price-note reveal"><span data-i18n="price_label">Стоимость</span> — <em data-i18n="price_value">по запросу</em></p>
+      </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="section section-light" id="advantages">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="num">04</span>
+          <h2 data-i18n="adv_title">Преимущества</h2>
+          <p data-i18n="adv_sub">Что вы получаете, работая со мной напрямую.</p>
+        </header>
+        <div class="adv-grid">
+          <article class="adv reveal"><h3 data-i18n="a1_t">Индивидуальный подход</h3><p data-i18n="a1_d">Разбираюсь в вашем деле и строю сайт под ваши задачи, а не по готовому шаблону.</p></article>
+          <article class="adv reveal"><h3 data-i18n="a2_t">Современный дизайн</h3><p data-i18n="a2_d">Чистая типографика, продуманные пропорции и сдержанные акценты.</p></article>
+          <article class="adv reveal"><h3 data-i18n="a3_t">Адаптация под все устройства</h3><p data-i18n="a3_d">Сайт одинаково аккуратно выглядит на телефоне, планшете и компьютере.</p></article>
+          <article class="adv reveal"><h3 data-i18n="a4_t">Удобная навигация</h3><p data-i18n="a4_d">Посетитель быстро находит нужное и без лишних усилий доходит до обращения.</p></article>
+          <article class="adv reveal"><h3 data-i18n="a5_t">Обсуждение деталей перед началом</h3><p data-i18n="a5_d">Заранее согласуем структуру, задачи и ожидания, чтобы результат был предсказуемым.</p></article>
+          <article class="adv reveal"><h3 data-i18n="a6_t">Передача готового сайта</h3><p data-i18n="a6_d">После финальной проверки сайт передаётся вам вместе со всем необходимым.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Этапы -->
+    <section class="section" id="process">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="num">05</span>
+          <h2 data-i18n="process_title">Этапы работы</h2>
+          <p data-i18n="process_sub">Четыре понятных шага от идеи до готового сайта.</p>
+        </header>
+        <ol class="steps">
+          <li class="step reveal"><span class="step-n">01</span><div><h3 data-i18n="p1_t">Обсуждение проекта</h3><p data-i18n="p1_d">Узнаю о вашем деле, целях и пожеланиях. Согласуем задачи и формат работы.</p></div></li>
+          <li class="step reveal"><span class="step-n">02</span><div><h3 data-i18n="p2_t">Разработка дизайна и структуры</h3><p data-i18n="p2_d">Продумываю структуру страниц и визуальный стиль под ваш бизнес.</p></div></li>
+          <li class="step reveal"><span class="step-n">03</span><div><h3 data-i18n="p3_t">Создание и согласование сайта</h3><p data-i18n="p3_d">Собираю сайт, показываю результат и вношу правки вместе с вами.</p></div></li>
+          <li class="step reveal"><span class="step-n">04</span><div><h3 data-i18n="p4_t">Финальная проверка и передача сайта</h3><p data-i18n="p4_d">Проверяю работу на всех устройствах и передаю готовый сайт вам.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="section section-alt" id="reviews">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="num">06</span>
+          <h2 data-i18n="reviews_title">Отзывы</h2>
+          <p data-i18n="reviews_sub">Публикую только настоящие отзывы клиентов — с их согласия.</p>
+        </header>
+        <div class="reviews" id="reviewsGrid"></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container narrow">
+        <header class="section-head reveal">
+          <span class="num">07</span>
+          <h2 data-i18n="faq_title">Частые вопросы</h2>
+        </header>
+        <div class="faq">
+          <details class="reveal"><summary data-i18n="q1">Сколько стоит разработка сайта?</summary><div class="ans"><p data-i18n="a_q1">Стоимость зависит от типа сайта, объёма и сложности. Точную цену называю после обсуждения проекта, до начала работы.</p></div></details>
+          <details class="reveal"><summary data-i18n="q2">Сколько времени занимает создание?</summary><div class="ans"><p data-i18n="a_q2">Срок зависит от задачи: лендинг делается быстрее, многостраничный сайт или магазин — дольше. Конкретные сроки согласуем заранее.</p></div></details>
+          <details class="reveal"><summary data-i18n="q3">Можно ли заказать индивидуальный дизайн?</summary><div class="ans"><p data-i18n="a_q3">Да. Дизайн разрабатывается под ваш бизнес, а не берётся из готового шаблона.</p></div></details>
+          <details class="reveal"><summary data-i18n="q4">Кто оплачивает домен?</summary><div class="ans"><p data-i18n="a_q4">Домен оплачивает заказчик напрямую регистратору. Так он оформляется на вас и остаётся вашим.</p></div></details>
+          <details class="reveal"><summary data-i18n="q5">Можно ли самостоятельно обновлять информацию на сайте?</summary><div class="ans"><p data-i18n="a_q5">Это можно предусмотреть при разработке. Обсудим, какие данные вам нужно менять сами, и подберём удобное решение.</p></div></details>
+          <details class="reveal"><summary data-i18n="q6">Как происходит передача готового сайта?</summary><div class="ans"><p data-i18n="a_q6">После финальной проверки и вашего согласования я передаю сайт и всё необходимое для работы с ним, и объясняю, как им пользоваться.</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Заказ -->
+    <section class="section section-alt" id="order">
+      <div class="container order">
+        <header class="section-head reveal">
+          <span class="num">08</span>
+          <h2 data-i18n="order_title">Заказать сайт</h2>
+          <p data-i18n="order_sub">Заполните форму — подготовленная заявка откроется в WhatsApp или Telegram, останется нажать «Отправить».</p>
+        </header>
+        <form class="form reveal" id="orderForm" novalidate>
+          <div class="field">
+            <label for="f_name" data-i18n="f_name">Имя</label>
+            <input id="f_name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="f_contact" data-i18n="f_contact">Контакт</label>
+            <input id="f_contact" name="contact" type="text" autocomplete="off" required data-i18n-ph="f_contact_ph" placeholder="Телефон, WhatsApp или @username">
+          </div>
+          <div class="field">
+            <label for="f_type" data-i18n="f_type">Тип сайта</label>
+            <select id="f_type" name="type">
+              <option value="landing" data-i18n="s1_t">Лендинги</option>
+              <option value="business" data-i18n="s2_t">Сайты для бизнеса</option>
+              <option value="card" data-i18n="s3_t">Сайты-визитки</option>
+              <option value="shop" data-i18n="s4_t">Интернет-магазины</option>
+              <option value="custom" data-i18n="s5_t">Индивидуальные веб-проекты</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f_budget" data-i18n="f_budget">Предполагаемый бюджет</label>
+            <input id="f_budget" name="budget" type="text" data-i18n-ph="f_budget_ph" placeholder="Например, 150 000 ₸ или «пока не знаю»">
+          </div>
+          <div class="field full">
+            <label for="f_desc" data-i18n="f_desc">Описание проекта</label>
+            <textarea id="f_desc" name="desc" rows="4" required data-i18n-ph="f_desc_ph" placeholder="Чем занимаетесь и какой сайт нужен"></textarea>
+          </div>
+          <div class="field full">
+            <label for="f_wish" data-i18n="f_wish">Дополнительные пожелания</label>
+            <textarea id="f_wish" name="wish" rows="3" data-i18n-ph="f_wish_ph" placeholder="Примеры сайтов, сроки, цвета — всё, что важно"></textarea>
+          </div>
+          <p class="form-error" id="formError" role="alert" hidden></p>
+          <div class="form-actions full">
+            <button type="button" class="btn btn-primary" id="sendWA" data-i18n="send_wa">Отправить в WhatsApp</button>
+            <button type="button" class="btn btn-ghost" id="sendTG" data-i18n="send_tg">Отправить в Telegram</button>
+          </div>
+          <p class="form-note" data-i18n="form_note">Для Telegram текст заявки также копируется в буфер обмена — при необходимости вставьте его в чат.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Контакты / подвал -->
+  <footer class="footer" id="contacts">
+    <div class="container">
+      <span class="num">09</span>
+      <h2 data-i18n="contacts_title">Контакты</h2>
+      <p class="lead" data-i18n="contacts_sub">Напишите — обсудим ваш проект и подберём подходящее решение.</p>
+      <ul class="contacts">
+        <li><span data-i18n="c_wa">WhatsApp</span><a href="https://wa.me/77078962407" target="_blank" rel="noopener">+7 707 896 24 07</a></li>
+        <li><span>Telegram</span><a href="https://t.me/DeepFrameWeb" target="_blank" rel="noopener">@DeepFrameWeb</a></li>
+        <li><span>Email</span><a href="mailto:forkikm2009@gmail.com">forkikm2009@gmail.com</a></li>
+      </ul>
+      <div class="footer-bottom">
+        <span>Мансур • DeepFrame · <span data-i18n="city">Алматы</span></span>
+        <span>© <span id="year">2026</span> DeepFrame</span>
+        <a href="#home" data-link data-i18n="to_top">Наверх ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
