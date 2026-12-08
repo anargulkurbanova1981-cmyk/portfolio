@@ -411,3 +411,10 @@ textarea{resize:vertical;min-height:90px}
   .reveal{opacity:1;transform:none}
   .fab{opacity:1;transform:none}
 }
+[class*="netlify-badge"],
+[id*="netlify-badge"],
+a[href*="netlify.com"][style*="position: fixed"],
+a[href*="netlify.com"][style*="z-index"] {
+  display: none !important;
+  visibility: hidden !important;
+}
